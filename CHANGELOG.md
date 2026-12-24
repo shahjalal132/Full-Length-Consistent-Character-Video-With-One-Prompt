@@ -1,5 +1,16 @@
 # Changelog
 
+## v4.0.0-rc2 (2026-12-24): voice anchor
+
+Teams reported the voice changing between scenes. Measured on a tester's 9-clip export, the median pitch moved from 87 to 143 Hz (about 8.6 semitones), enough to sound like different people.
+
+- **VOICE ANCHOR replaces the short VOICE line.** The agent now designs one 25–45-word sentence from the character (age band and gender, read from the photo when there is one) and the video's mood (pace and persona), plus the user's accent, and pastes it word for word into every speaking scene. Section 2b holds the pattern, a register-by-age table, a pace-by-topic table and two examples.
+- **Rules:** aim for a mid register (no very deep, booming, high or raspy words); no emotion in the anchor; the delivery sets the mood but never describes the pitch (Excited is now "a little faster", Sad "slowly and softly, sounding sad").
+- **Scene 1 sets the reference voice** and is regenerated once if it plainly does not fit the anchor; a later clip that sounds like a different person is Audio unusable (5d).
+- **Lines:** one sentence where possible; two sentences in one line were where words repeated or a clip failed. New symptom row for a line spoken twice.
+- **Intake:** the voice question now defaults to "the AI designs a voice to fit the character and the topic".
+- Test (pre-release server, 2026-12-24): the same eight lines with the anchor came back word-exact, with the pitch range down to 95–115 Hz (about 3.3 semitones). One clip in eight still went deep and creaky, so every clip is still checked.
+
 ## v4.0.0-rc1 (2026-12-23): VideoExpress 4.0
 
 Rebuilt from the community "Full-Length Consistent Character Video with One Prompt" workflow for VideoExpress 4.0 and tested once end to end on a pre-release VideoExpress 4.0 ("Stop Waiting for Motivation", 7 scenes, generated character, Lipsync HD; exported 46.25 s, 1080×1920, 0 retries).

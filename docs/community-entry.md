@@ -2,7 +2,7 @@
 
 **Slug:** `full-length-consistent-character-video-with-one-prompt`
 **Creator:** @videoexpress
-**Version:** 4.0.0-rc1 · 2026-12-23 (release candidate; tested on a pre-release server)
+**Version:** 4.0.0-rc2 · 2026-12-24 (release candidate; tested on a pre-release server)
 **Tools:** VideoExpress 4.0 · ChatGPT (desktop app built-in browser, or cloud browser) · Codex with browser control · Claude (Claude in Chrome / desktop app built-in browser)
 **Tags:** talking video, consistent character, lip sync, faceless channel, TikTok, Reels, Shorts, 9:16, AI video, browser automation
 **Thumbnail:** `assets/thumbnail/thumbnail-1200x630.png` (to be added)

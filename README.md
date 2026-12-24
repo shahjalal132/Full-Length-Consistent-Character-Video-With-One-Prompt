@@ -1,10 +1,10 @@
-# Full-Length Consistent Character Talking Video: VideoExpress 4.0 (v4.0.0-rc1)
+# Full-Length Consistent Character Talking Video: VideoExpress 4.0 (v4.0.0-rc2)
 
 **Give a topic and get back a finished vertical (9:16) talking video: one character who looks the same in every scene and speaks to camera in one steady voice, telling a short story with an emotional rollercoaster and ending on a call to action.**
 
 Your AI agent does all the work in [VideoExpress](https://app.videoexpress.ai/) in your own browser: it writes the script, makes the character (or puts you in it from your photo), saves the character so it stays the same, makes every scene picture and talking clip, places the clips in order, trims the silent tails, saves the project under its own name and exports it. No GO round, no audits and no approval rounds for routine creative steps: one reply from you, one finished video back.
 
-> **Status: release candidate (v4.0.0-rc1, 2026-12-23).** Rebuilt for VideoExpress 4.0 as one standalone system prompt in the same layout as the other 4.0 workflows. Tested once on a pre-release VideoExpress 4.0 ("Stop Waiting for Motivation", 7 scenes, generated character): 7/7 clips with every word right, the same face and voice in every scene, 0 retries, exported 46 s at 1080×1920. The production server and the "my photo" path have not been checked yet. See [CHANGELOG.md](CHANGELOG.md).
+> **Status: release candidate (v4.0.0-rc2, 2026-12-24).** Rebuilt for VideoExpress 4.0 as one standalone system prompt in the same layout as the other 4.0 workflows. Tested once on a pre-release VideoExpress 4.0 ("Stop Waiting for Motivation", 7 scenes, generated character): 7/7 clips with every word right, the same face and voice in every scene, 0 retries, exported 46 s at 1080×1920. The production server and the "my photo" path have not been checked yet. See [CHANGELOG.md](CHANGELOG.md).
 
 ## Quick start (3 minutes)
 
@@ -23,7 +23,7 @@ Your AI agent does all the work in [VideoExpress](https://app.videoexpress.ai/) 
    | Character | generate one (describe them, or "you choose"), or "my photo" uploaded as `STAR - photo` |
    | Topic | one line; "surprise me" works |
    | Length | 60 s (30–90 s) |
-   | Voice | neutral American English, warm and friendly, natural pace |
+   | Voice | designed by the AI to fit the character and topic (neutral American accent) |
 
 5. **Wait.** The agent posts a short production card, checkpoints along the way so a stopped session can be resumed, and ends with the real status. The video waits in **My Videos**.
 

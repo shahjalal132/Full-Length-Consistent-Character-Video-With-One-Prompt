@@ -24,7 +24,8 @@ Use a chat that can operate a browser, give it the system prompt from `SYSTEM_PR
 | The face changes between scenes | The reference slot was empty or held the wrong picture. Use Character → the saved anchor → Choose. |
 | The character smiles in a sad scene | The scene prompt needs its mouth line ("lips pressed together, not smiling"). |
 | A hand or a watch appears in a clip | Make the picture again with the hands lower and still, add "no watch, no jewellery", regenerate the clip once. |
-| The voice changes | The voice line must be pasted exactly in every scene. A lower voice in a sad scene is normal. |
+| The voice changes | The voice anchor (one sentence describing age, register, accent and pace) must be pasted word for word in every scene, and the delivery must not describe the pitch. A lower voice in a sad scene is normal. |
+| A line is spoken twice | Regenerate the clip once; keep each line one sentence. |
 | "Please wait until your existing videos are generated…" | Up to three clips render at once. Wait and click once more. |
 | "Your project is empty." | Add the first clip, then Save; the first Save asks for the project name. |
 | Save did not ask for a name | It overwrote the open project. Use Save Project As with the new name and check which project changed. |

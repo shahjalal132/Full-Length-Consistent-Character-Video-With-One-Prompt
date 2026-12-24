@@ -1,8 +1,8 @@
-# Putting v4.0.0-rc1 on GitHub
+# Putting v4.0.0-rc2 on GitHub
 
 Repo: https://github.com/shahjalal132/Full-Length-Consistent-Character-Video-With-One-Prompt
 
-This is the **Full-Length Consistent Character Talking Video** workflow (Consistent Character Talking Video Producer) v4.0.0-rc1: a release candidate for VideoExpress 4.0, tested on a pre-release server only. It replaces the earlier community version.
+This is the **Full-Length Consistent Character Talking Video** workflow (Consistent Character Talking Video Producer) v4.0.0-rc2: a release candidate for VideoExpress 4.0, tested on a pre-release server only. It replaces the earlier community version.
 
 `SYSTEM_PROMPT.md` is the whole workflow: everything below its line is pasted into a chat or onto the community page, and it loads nothing else. Edit that one file to change the workflow.
 
@@ -38,6 +38,6 @@ Full-Length-Consistent-Character-Video-With-One-Prompt/
 ## (b) Upload steps
 
 1. Review the diff against the current `main`.
-2. Commit with a message that names the version (for example `v4.0.0-rc1: ...`) and push to `main`.
+2. Commit with a message that names the version (for example `v4.0.0-rc2: ...`) and push to `main`.
 3. Test the system prompt in a fresh chat on production once it is live.
 4. Add the thumbnail under `assets/thumbnail/` and fill the community page from `docs/community-entry.md`.
